@@ -1,5 +1,8 @@
-<h1 align="center">Hi 👋, I'm G Nihal</h1>
-<h3 align="center">Software Developer | Building Real-World Projects</h3>
+<div align="center">
+
+<h1 align="center">Hi, I'm G Nihal</h1>
+
+**Full Stack Developer | Building Real-World Projects**
 
 <p align="center">
   <a href="https://www.gnihal.com" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
@@ -7,36 +10,56 @@
   <a href="mailto:nihalmohammad705@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
+</div>
+
 ---
 
-### 👋 About Me
+## About
 
-- 🔭 Currently building **[SabAi-Pay](https://github.com/nihal705/SabAi-Pay)** — an AI-powered UPI payment assistant prototype exploring Agent Pay & Reserve Pay concepts
-- 💛 Most invested in **[MyCodeNotes](https://github.com/nihal705/MyCodeNotes)** — a full-stack learning platform with LeetCode solutions, practice problems, concepts and notes as I learn, now with **NextraAI**, a RAG-powered AI assistant, progress tracking and mock tests
-- 🏏 Also building & maintaining **[KwikCric](https://github.com/nihal705/kwikcric)** — a cricket analytics platform with player rankings and tournament history
-- 🗄️ My usual stack: Neon/Supabase + Node.js backend on Render, React frontend on Vercel
-- 🧩 Sharpening problem-solving through DSA while building real full-stack projects
-- 💬 Always open to learning something new alongside my coursework
-- 🎓 Currently in my 7th semester of B.E. Computer Science Engineering
+- 7th Sem CSE student focused on building practical web applications and full-stack software solutions
+- Hands-on experience across frontend, backend, databases and authentication
+- Building **[MyCodeNotes](https://github.com/nihal705/MyCodeNotes)** — a learning platform with DSA problems, concepts, notes and NextraAI, a RAG-powered study assistant
+- Strengthening DSA and problem-solving through real project development
 
 ---
 
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+
+  **Languages**
+  <br>
+  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+
+  **Frontend**
+  <br>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
+
+  **Backend**
+  <br>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+
+  **Databases**
+  <br>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+
+  **Tools**
+  <br>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+  
 </p>
 
 ---
@@ -51,13 +74,32 @@
 
 ### 📌 Featured Projects
 
-| Project | Description |
-|---|---|
-| [MyCodeNotes](https://github.com/nihal705/MyCodeNotes) | Full-stack learning platform with DSA, problems and notes with NextraAI (RAG-powered AI assistant) |
-| [kwikcric](https://github.com/nihal705/kwikcric) | Cricket analytics platform with player rankings & tournament history |
-| [SabAi-Pay](https://github.com/nihal705/SabAi-Pay) | AI-powered UPI payment assistant — Agent Pay & Reserve Pay, built with React, Node.js & Gemini AI |
-| [weather-app](https://github.com/nihal705/weather-app) | Responsive weather app with real-time data using a weather API |
-| [VelvetRow](https://github.com/nihal705/velvetrow) | MERN-stack movie ticket booking app with real-time seat selection & secure payments |
+<table>
+  <tr>
+    <td><strong><a href="https://github.com/nihal705/MyCodeNotes">MyCodeNotes</a></strong></td>
+    <td>Full-stack learning platform with DSA problems, concepts, notes and NextraAI, a RAG-powered study assistant</td>
+  </tr>
+  <tr>
+    <td><strong><a href="https://github.com/nihal705/inkwell">InkWell</a></strong></td>
+    <td>Multi-author article publishing platform on .NET 10, with admin review workflow and a focus-mode reading experience</td>
+  </tr>
+  <tr>
+    <td><strong><a href="https://github.com/nihal705/kwikcric">KwikCric</a></strong></td>
+    <td>Cricket stats, player/team rankings & tournament history</td>
+  </tr>
+  <tr>
+    <td><strong><a href="https://github.com/nihal705/SabAi-Pay">SabAI Pay</a></strong></td>
+    <td>AI-powered UPI payment assistant — Agent Pay & Reserve Pay</td>
+  </tr>
+  <tr>
+    <td><strong><a href="https://github.com/nihal705/velvetrow">VelvetRow</a></strong></td>
+    <td>MERN-stack movie ticket booking app with real-time seat selection</td>
+  </tr>
+  <tr>
+    <td><strong><a href="https://github.com/nihal705/weather-app">weather-app</a></strong></td>
+    <td>Responsive weather app with real-time data using a weather API</td>
+  </tr>
+</table>
 
 <!--
 ---
