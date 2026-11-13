@@ -16,7 +16,7 @@
 
 ## About
 
-- 7th Sem CSE student focused on building practical web applications and full-stack software solutions
+- 7th Sem CSE student focused on building practical web applications and full stack software solutions
 - Hands-on experience across frontend, backend, databases and authentication
 - Building **[MyCodeNotes](https://github.com/nihal705/MyCodeNotes)** — a learning platform with DSA problems, concepts, notes and NextraAI, a RAG-powered study assistant
 - Strengthening DSA and problem-solving through real project development
