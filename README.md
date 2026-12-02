@@ -67,7 +67,7 @@
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=nihal705&theme=radical&hide_border=true" alt="Nihal's GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=nihal705&theme=radical&hide_border=true&mode=daily" alt="Nihal's GitHub Streak" />
 </p>
 
 ---
